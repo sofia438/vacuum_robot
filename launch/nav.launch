@@ -1,0 +1,13 @@
+<launch>
+  <!-- Map file argument -->
+  <arg name="map_file" default="$(find vacuum_robot)/maps/map.yaml"/>
+
+  <!--env name="TURTLEBOT3_MODEL" value="waffle"/-->
+
+  <!-- Start navigation stack -->
+  <include file="$(find turtlebot3_gazebo)/launch/turtlebot3_house.launch"/>
+  <include file="$(find turtlebot3_navigation)/launch/turtlebot3_navigation.launch">
+    <arg name="map_file" value="$(arg map_file)"/>
+  </include>
+</launch>
+

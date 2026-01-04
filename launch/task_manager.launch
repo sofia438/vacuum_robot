@@ -1,0 +1,9 @@
+<launch>
+  <node pkg="vacuum_robot" type="qr_reader.py" name="qr_reader" output="screen">
+    <param name="image_topic" value="/camera/image_raw"/>
+  </node>
+
+  <node pkg="vacuum_robot" type="task_manager.py" name="task_manager" output="screen">
+    <param name="mission_file" value="$(find vacuum_robot)/config/mission.yaml"/>
+  </node>
+</launch>

@@ -1,0 +1,7 @@
+<launch>
+  <!-- Set TurtleBot3 model -->
+  <env name="TURTLEBOT3_MODEL" value="waffle"/>
+
+  <!-- Launch TurtleBot3 house world -->
+  <include file="$(find turtlebot3_gazebo)/launch/turtlebot3_house.launch"/>
+</launch>

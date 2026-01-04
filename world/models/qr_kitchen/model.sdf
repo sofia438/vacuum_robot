@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="qr_kitchen">
+    <static>true</static>
+
+    <link name="link">
+      <visual name="visual">
+        <geometry>
+          <plane>
+            <normal>0 0 1</normal>
+            <size>0.6 0.6</size>
+          </plane>
+        </geometry>
+
+        <material>
+          <script>
+            <uri>model://qr_kitchen/materials/scripts</uri>
+            <uri>model://qr_kitchen/materials/textures</uri>
+            <name>QR/Kitchen</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

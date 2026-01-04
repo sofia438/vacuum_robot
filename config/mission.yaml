@@ -1,0 +1,46 @@
+rooms: [LIVINGROOM, CORRIDOR, BEDROOM, KITCHEN]
+
+LIVINGROOM:
+  qr_expected: "ROOM=LIVINGROOM"
+  entry_goal:
+    x: -0.047
+    y: 0.523
+    theta: -3.126
+  cleaning_goals:
+    - {x: -0.444, y: 3.053, theta: 2.83}
+    - {x: -2.016, y: 4.761, theta: -1.98}
+    - {x: -4.317, y: 0.752, theta: 1.24}
+
+CORRIDOR:
+  qr_expected: "ROOM=CORRIDOR"
+  entry_goal:
+    x: 0.143
+    y: 0.499
+    theta: 0.098
+  cleaning_goals:
+    - {x: 1.80, y: 0.43, theta: 0.00}
+    - {x: 1.62, y: 0.46, theta: 3.05}
+    - {x: 1.39, y: 0.69, theta: -2.90}
+
+BEDROOM:
+  qr_expected: "ROOM=BEDROOM"
+  entry_goal:
+    x: 2.617
+    y: 0.475
+    theta: -0.02
+  cleaning_goals:
+    - {x: 3.40, y: 0.96, theta: 0.02}
+    - {x: 7.04, y: 3.69, theta: -1.72}
+    - {x: 7.11, y: 3.71, theta: 3.03}
+
+KITCHEN:
+  qr_expected: "ROOM=KITCHEN"
+  entry_goal:
+    x: -6.187
+    y: 1.356
+    theta: -1.552
+  cleaning_goals:
+    - {x: -5.9925, y: 0.9943, theta: -1.553}
+    - {x: -6.3654, y: 0.2308, theta: -1.145}
+    - {x: -5.7262, y: -2.6634, theta: 1.012}
+

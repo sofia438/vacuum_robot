@@ -1,0 +1,14 @@
+material QR/LivingRoom
+{
+  technique
+  {
+    pass
+    {
+      texture_unit
+      {
+        texture qr_livingroom.png
+        filtering trilinear
+      }
+    }
+  }
+}

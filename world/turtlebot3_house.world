@@ -1,0 +1,113 @@
+<sdf version="1.4">
+  <world name="default">
+
+    <!-- Sun -->
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <!-- Ground -->
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <!-- Physics -->
+    <physics type="ode">
+      <real_time_update_rate>1000</real_time_update_rate>
+      <max_step_size>0.001</max_step_size>
+      <real_time_factor>1</real_time_factor>
+    </physics>
+
+    <!-- House -->
+    <include>
+      <uri>model://turtlebot3_house</uri>
+    </include>
+
+    <!-- ================= QR PANELS ================= -->
+
+    <!-- LIVING ROOM -->
+    <model name="qr_livingroom">
+      <static>true</static>
+      <pose>-0.3 0.5 0.2 0 1.57 3.14</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.25 0.25 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>model://qr_livingroom/materials/scripts</uri>
+              <name>QR/LivingRoom</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- CORRIDOR -->
+    <model name="qr_corridor">
+      <static>true</static>
+      <pose>0.3 0.5 0.2 0 1.57 0.1</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.25 0.25 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>model://qr_corridor/materials/scripts</uri>
+              <name>QR/Corridor</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- BEDROOM -->
+    <model name="qr_bedroom">
+      <static>true</static>
+      <pose>2.8 0.5 0.2 0 1.57 3.14</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.25 0.25 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>model://qr_bedroom/materials/scripts</uri>
+              <name>QR/Bedroom</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <!-- KITCHEN -->
+    <model name="qr_kitchen">
+      <static>true</static>
+      <pose>-6.0 1.4 0.2 0 1.57 1.57</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <box>
+              <size>0.25 0.25 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <script>
+              <uri>model://qr_kitchen/materials/scripts</uri>
+              <name>QR/Kitchen</name>
+            </script>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+  </world>
+</sdf>
